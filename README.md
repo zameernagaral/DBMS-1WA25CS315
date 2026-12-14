@@ -6,31 +6,57 @@
 
 ## Execution Screenshots
 
-### Program 1 & 2: Insurance Database
+### Program 1: Insurance Database
+
+**DESC person**
+![DESC person](screenshots/Week01_Insurance_DB/01_desc_person.png)
+
+**DESC car**
+![DESC car](screenshots/Week01_Insurance_DB/02_desc_car.png)
+
+**DESC accident**
+![DESC accident](screenshots/Week01_Insurance_DB/03_desc_accident.png)
+
+**DESC owns**
+![DESC owns](screenshots/Week01_Insurance_DB/04_desc_owns.png)
+
+**DESC participated**
+![DESC participated](screenshots/Week01_Insurance_DB/05_desc_participated.png)
+
+**Update damage_amount to 25000 and SELECT * FROM participated**
+![Update damage_amount to 25000 and SELECT * FROM participated](screenshots/Week01_Insurance_DB/06_update_and_select_participated.png)
+
+**Week 1 SQL execution script (update, insert accident, select)**
+![Week 1 SQL execution script (update, insert accident, select)](screenshots/Week01_Insurance_DB/07_week1_queries_script.png)
+
+**Display driver_id with damage_amount >= 25000**
+![Display driver_id with damage_amount >= 25000](screenshots/Week01_Insurance_DB/08_driver_id_damage_gte_25000.png)
+
+### Program 2: Additional Queries on Insurance Database
 
 **Display CAR in ascending order of year**
-![Display CAR in ascending order of year](screenshots/Week01_02_Insurance_DB/01_car_order_by_year.png)
+![Display CAR in ascending order of year](screenshots/Week02_Insurance_Additional_Queries/01_car_order_by_year.png)
 
 **Number of accidents involving Lancer cars**
-![Number of accidents involving Lancer cars](screenshots/Week01_02_Insurance_DB/02_lancer_accident_count.png)
+![Number of accidents involving Lancer cars](screenshots/Week02_Insurance_Additional_Queries/02_lancer_accident_count.png)
 
 **Total people who owned cars in 2008 accidents**
-![Total people who owned cars in 2008 accidents](screenshots/Week01_02_Insurance_DB/03_people_accidents_2008.png)
+![Total people who owned cars in 2008 accidents](screenshots/Week02_Insurance_Additional_Queries/03_people_accidents_2008.png)
 
 **Number of 2008 accidents involving Lancer**
-![Number of 2008 accidents involving Lancer](screenshots/Week01_02_Insurance_DB/04_lancer_accidents_2008.png)
+![Number of 2008 accidents involving Lancer](screenshots/Week02_Insurance_Additional_Queries/04_lancer_accidents_2008.png)
 
 **PARTICIPATED ordered by damage_amount DESC**
-![PARTICIPATED ordered by damage_amount DESC](screenshots/Week01_02_Insurance_DB/05_participated_damage_desc.png)
+![PARTICIPATED ordered by damage_amount DESC](screenshots/Week02_Insurance_Additional_Queries/05_participated_damage_desc.png)
 
 **Average damage amount**
-![Average damage amount](screenshots/Week01_02_Insurance_DB/06_avg_damage_amount.png)
+![Average damage amount](screenshots/Week02_Insurance_Additional_Queries/06_avg_damage_amount.png)
 
 **Drivers with damage > average damage**
-![Drivers with damage > average damage](screenshots/Week01_02_Insurance_DB/07_drivers_above_avg_damage.png)
+![Drivers with damage > average damage](screenshots/Week02_Insurance_Additional_Queries/07_drivers_above_avg_damage.png)
 
 **Maximum damage amount**
-![Maximum damage amount](screenshots/Week01_02_Insurance_DB/08_max_damage_amount.png)
+![Maximum damage amount](screenshots/Week02_Insurance_Additional_Queries/08_max_damage_amount.png)
 
 ### Program 3 & 4: Bank Database
 
